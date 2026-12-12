@@ -10129,9 +10129,15 @@
     },
     {
       "rank": 491,
-      "name": "Mowin",
+      "name": "iDeadmen",
       "points": 91400,
-      "regions": []
+      "regions": [
+        "Varlamore",
+        "Karamja",
+        "Kandarin",
+        "Morytania",
+        "Tirannwn"
+      ]
     },
     {
       "rank": 492,
